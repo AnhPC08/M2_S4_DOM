@@ -1,0 +1,9 @@
+.exercise {
+  margin: 50px;
+  max-width: 600px;
+}
+
+#bai5-result {
+  color: blue;
+  font-weight: bold;
+}

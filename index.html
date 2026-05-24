@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/BTVN/style.css" />
+  </head>
+  <body>
+    <!-- Bài 5 -->
+    <div id="bai-5" class="exercise">
+      <h3>Bài 5: Bắt sự kiện bàn phím</h3>
+      <label for="bai5-input">Hãy gõ thử một phím bất kỳ: </label>
+      <input type="text" id="bai5-input" placeholder="Gõ vào đây..." />
+      <p>Phím bạn vừa nhấn là: <span id="bai5-result">...</span></p>
+    </div>
+
+    <!-- Bài 6 -->
+    <div id="bai-6" class="exercise">
+      <h3>Bài 6: Thêm và Xóa phần tử động</h3>
+
+      <button id="bai6-add-btn">Add Item</button>
+      <button id="bai6-remove-btn">Remove Last</button>
+
+      <ul id="bai6-item-list"></ul>
+    </div>
+
+    <!-- Bài 7 -->
+    <div id="bai-7" class="exercise">
+      <h3>Bài 7: Xử lý Form và preventDefault</h3>
+
+      <form id="bai7-form">
+        <div style="margin-bottom: 10px">
+          <label for="bai7-username">Username: </label>
+          <input
+            type="text"
+            id="bai7-username"
+            placeholder="Nhập tên..."
+            required
+          />
+        </div>
+
+        <div style="margin-bottom: 10px">
+          <label for="bai7-email">Email: </label>
+          <input
+            type="email"
+            id="bai7-email"
+            placeholder="Nhập email..."
+            required
+          />
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- Bài 8 -->
+    <div id="bai-8" class="exercise">
+      <h3>Bài 8: Duyệt cây DOM (DOM Traversal)</h3>
+
+      <ul id="bai8-list">
+        <li>
+          Mục dữ liệu số 1
+          <button class="bai8-delete-btn" style="margin-left: 10px">Xóa</button>
+        </li>
+        <li>
+          Mục dữ liệu số 2
+          <button class="bai8-delete-btn" style="margin-left: 10px">Xóa</button>
+        </li>
+        <li>
+          Mục dữ liệu số 3
+          <button class="bai8-delete-btn" style="margin-left: 10px">Xóa</button>
+        </li>
+        <li>
+          Mục dữ liệu số 4
+          <button class="bai8-delete-btn" style="margin-left: 10px">Xóa</button>
+        </li>
+        <li>
+          Mục dữ liệu số 5
+          <button class="bai8-delete-btn" style="margin-left: 10px">Xóa</button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Bài 9 -->
+    <div id="bai-9" class="exercise">
+      <h3>Bài 9: Ngăn chặn sự kiện lan truyền (Event Bubbling)</h3>
+
+      <div
+        id="bai9-parent"
+        style="
+          padding: 40px;
+          background-color: #ffe4e1;
+          border: 2px dashed #ff69b4;
+          text-align: center;
+          cursor: pointer;
+        "
+      >
+        <p style="margin-top: 0">
+          Đây là khu vực thẻ Parent (Click thử vào nền hồng xem)
+        </p>
+
+        <button
+          id="bai9-child"
+          style="padding: 10px 20px; font-size: 16px; cursor: pointer"
+        >
+          Nút bấm Child
+        </button>
+      </div>
+    </div>
+
+    <!-- Bài 10 -->
+    <div id="bai-10" class="exercise">
+      <h3>Bài 10: Ứng dụng "Color Switcher" nâng cao</h3>
+
+      <div style="text-align: center; padding: 20px 0">
+        <p style="font-size: 18px">
+          Màu nền hiện tại đang là:
+          <span
+            id="bai10-color-display"
+            style="font-weight: bold; text-transform: uppercase"
+            >Mặc định</span
+          >
+        </p>
+
+        <button
+          id="bai10-btn"
+          style="padding: 10px 20px; font-size: 16px; cursor: pointer"
+        >
+          Change Background
+        </button>
+      </div>
+    </div>
+
+    <script src="/BTVN/main.js"></script>
+  </body>
+</html>
